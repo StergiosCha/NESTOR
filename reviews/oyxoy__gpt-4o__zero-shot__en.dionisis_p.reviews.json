@@ -1,0 +1,50 @@
+{
+  "oyxoy-0325": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T09:58:41",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 1,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 4
+  },
+  "oyxoy-0545": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:10:56",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  },
+  "oyxoy-0690": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:11:30",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 0,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 3
+  },
+  "oyxoy-0802": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:11:55",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 0,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 3
+  }
+}

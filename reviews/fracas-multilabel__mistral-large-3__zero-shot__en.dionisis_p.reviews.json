@@ -1,0 +1,38 @@
+{
+  "fracas-multilabel-0024": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T09:56:10",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  },
+  "fracas-multilabel-0257": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:09:46",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  },
+  "fracas-multilabel-0566": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:10:33",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  }
+}

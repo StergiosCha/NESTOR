@@ -1,0 +1,26 @@
+{
+  "fracas-0422": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T09:52:34",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  },
+  "fracas-0585": {
+    "reviewer": "dionisis_p",
+    "reviewed_at": "2026-09-13T10:02:35",
+    "general_notes": "",
+    "phenomenon_id": 2,
+    "phenomenon_id_notes": "",
+    "soundness": 2,
+    "soundness_notes": "",
+    "consistency": 1,
+    "consistency_notes": "",
+    "total": 5
+  }
+}
