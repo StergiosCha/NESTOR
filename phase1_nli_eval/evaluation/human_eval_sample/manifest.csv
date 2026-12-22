@@ -1,0 +1,311 @@
+uid,cell,dataset,model,item_id,origin,existing_reviewer,stratum,cell_usable_n,cell_low_n,assigned_codes,prediction_correct
+u000,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0397,has_one_score,dionisis_p,low,426,214,A1,0
+u001,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0624,has_one_score,dionisis_p,low,426,214,A1,0
+u002,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0626,has_one_score,dionisis_p,rest,427,158,A1,1
+u003,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0557,has_one_score,dionisis_p,rest,427,127,A1,1
+u004,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0704,has_one_score,dionisis_p,low,427,127,A1,0
+u005,fracas-extended__grok-4-20__zero-shot__en,fracas-extended,grok-4-20,fracas-0360,has_one_score,dionisis_p,rest,427,188,A1,1
+u006,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0410,has_one_score,dionisis_p,rest,427,219,A1,1
+u007,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0422,has_one_score,dionisis_p,rest,427,218,A1,1
+u008,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0585,has_one_score,dionisis_p,rest,427,218,A1,1
+u009,fracas-multilabel__deepseek-r1__zero-shot__en,fracas-multilabel,deepseek-r1,fracas-multilabel-0436,has_one_score,dionisis_p,low,712,194,A1,1
+u010,fracas-multilabel__gpt-5.4__zero-shot__en,fracas-multilabel,gpt-5.4,fracas-multilabel-0488,has_one_score,dionisis_p,rest,713,163,A1,0
+u011,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0005,has_one_score,dionisis_p,low,713,252,A1,1
+u012,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0083,has_one_score,dionisis_p,rest,713,252,A1,1
+u013,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0484,has_one_score,dionisis_p,rest,713,252,A1,1
+u014,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0658,has_one_score,dionisis_p,rest,713,252,A1,1
+u015,fracas-multilabel__llama-3.3-70b__zero-shot__en,fracas-multilabel,llama-3.3-70b,fracas-multilabel-0093,has_one_score,dionisis_p,low,713,328,A8,0
+u016,fracas-multilabel__llama-4-maverick__zero-shot__en,fracas-multilabel,llama-4-maverick,fracas-multilabel-0276,has_one_score,dionisis_p,rest,711,278,A1,1
+u017,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0024,has_one_score,dionisis_p,low,713,286,A4,0
+u018,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0257,has_one_score,dionisis_p,rest,713,286,A3,1
+u019,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0566,has_one_score,dionisis_p,rest,713,286,A5,1
+u020,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0226,has_one_score,dionisis_p,low,342,147,A6,0
+u021,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0038,has_one_score,dionisis_p,rest,342,93,A7,1
+u022,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0290,has_one_score,dionisis_p,rest,342,157,A8,1
+u023,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0007,has_one_score,dionisis_p,rest,342,159,A1,1
+u024,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0001,has_one_score,penny_kyriazi,rest,342,108,A6,1
+u025,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0002,has_one_score,penny_kyriazi,low,342,108,A6,1
+u026,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0004,has_one_score,penny_kyriazi,low,342,108,A5,1
+u027,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0007,has_one_score,penny_kyriazi,rest,342,108,A5,1
+u028,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0010,has_one_score,penny_kyriazi,rest,342,108,A2,1
+u029,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0019,has_one_score,penny_kyriazi,rest,342,108,A7,1
+u030,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0020,has_one_score,penny_kyriazi,rest,342,108,A3,1
+u031,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0025,has_one_score,penny_kyriazi,rest,342,108,A4,1
+u032,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0026,has_one_score,penny_kyriazi,rest,342,108,A3,1
+u033,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0084,has_one_score,penny_kyriazi,rest,342,108,A4,1
+u034,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0085,has_one_score,penny_kyriazi,rest,342,108,A8,1
+u035,fracas__deepseek-r1__zero-shot__en,fracas,deepseek-r1,fracas-0086,has_one_score,penny_kyriazi,rest,342,108,A2,1
+u036,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0219,has_one_score,dionisis_p,low,342,101,A3,0
+u037,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0006,has_one_score,penny_kyriazi,rest,342,101,A7,1
+u038,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0007,has_one_score,penny_kyriazi,rest,342,101,A3,1
+u039,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0045,has_one_score,penny_kyriazi,rest,342,101,A3,1
+u040,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0047,has_one_score,penny_kyriazi,rest,342,101,A5,1
+u041,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0049,has_one_score,penny_kyriazi,rest,342,101,A2,1
+u042,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0050,has_one_score,penny_kyriazi,low,342,101,A6,0
+u043,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0052,has_one_score,penny_kyriazi,low,342,101,A8,0
+u044,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0103,has_one_score,penny_kyriazi,rest,342,101,A7,1
+u045,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0104,has_one_score,penny_kyriazi,rest,342,101,A4,1
+u046,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0106,has_one_score,penny_kyriazi,rest,342,101,A2,1
+u047,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0107,has_one_score,penny_kyriazi,low,342,101,A4,1
+u048,fracas__deepseek-v4-pro__zero-shot__en,fracas,deepseek-v4-pro,fracas-0129,has_one_score,penny_kyriazi,rest,342,101,A8,1
+u049,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0253,has_one_score,dionisis_p,rest,342,106,A4,1
+u050,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0001,has_one_score,penny_kyriazi,rest,342,106,A8,1
+u051,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0002,has_one_score,penny_kyriazi,rest,342,106,A6,1
+u052,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0129,has_one_score,penny_kyriazi,rest,342,106,A7,1
+u053,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0147,has_one_score,penny_kyriazi,rest,342,106,A4,1
+u054,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0157,has_one_score,penny_kyriazi,rest,342,106,A3,1
+u055,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0158,has_one_score,penny_kyriazi,low,342,106,A6,0
+u056,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0238,has_one_score,penny_kyriazi,rest,342,106,A7,1
+u057,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0239,has_one_score,penny_kyriazi,rest,342,106,A2,1
+u058,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0240,has_one_score,penny_kyriazi,rest,342,106,A8,1
+u059,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0298,has_one_score,penny_kyriazi,rest,342,106,A5,1
+u060,fracas__gpt-4o__zero-shot__en,fracas,gpt-4o,fracas-0331,has_one_score,penny_kyriazi,rest,342,106,A5,1
+u061,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0288,has_one_score,dionisis_p,rest,342,73,A5,1
+u062,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0006,has_one_score,penny_kyriazi,rest,342,73,A3,1
+u063,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0012,has_one_score,penny_kyriazi,low,342,73,A8,0
+u064,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0018,has_one_score,penny_kyriazi,rest,342,73,A7,1
+u065,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0020,has_one_score,penny_kyriazi,rest,342,73,A6,1
+u066,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0022,has_one_score,penny_kyriazi,rest,342,73,A4,1
+u067,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0047,has_one_score,penny_kyriazi,rest,342,73,A3,1
+u068,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0048,has_one_score,penny_kyriazi,low,342,73,A4,0
+u069,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0050,has_one_score,penny_kyriazi,low,342,73,A5,0
+u070,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0052,has_one_score,penny_kyriazi,rest,342,73,A2,1
+u071,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0053,has_one_score,penny_kyriazi,rest,342,73,A5,1
+u072,fracas__gpt-5.4__zero-shot__en,fracas,gpt-5.4,fracas-0056,has_one_score,penny_kyriazi,rest,342,73,A2,0
+u073,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0158,has_one_score,dionisis_p,low,342,86,A6,0
+u074,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0004,has_one_score,penny_kyriazi,rest,342,86,A3,1
+u075,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0006,has_one_score,penny_kyriazi,rest,342,86,A5,1
+u076,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0028,has_one_score,penny_kyriazi,rest,342,86,A7,1
+u077,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0048,has_one_score,penny_kyriazi,rest,342,86,A4,1
+u078,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0050,has_one_score,penny_kyriazi,low,342,86,A6,0
+u079,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0175,has_one_score,penny_kyriazi,rest,342,86,A2,1
+u080,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0178,has_one_score,penny_kyriazi,rest,342,86,A8,1
+u081,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0221,has_one_score,penny_kyriazi,rest,342,86,A3,1
+u082,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0230,has_one_score,penny_kyriazi,rest,342,86,A7,1
+u083,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0233,has_one_score,penny_kyriazi,rest,342,86,A8,1
+u084,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0238,has_one_score,penny_kyriazi,rest,342,86,A2,1
+u085,fracas__grok-4-20-reasoning__zero-shot__en,fracas,grok-4-20-reasoning,fracas-0302,has_one_score,penny_kyriazi,rest,342,86,A6,1
+u086,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0009,has_one_score,penny_kyriazi,rest,342,113,A4,1
+u087,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0119,has_one_score,penny_kyriazi,rest,342,113,A6,1
+u088,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0120,has_one_score,penny_kyriazi,rest,342,113,A4,1
+u089,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0132,has_one_score,penny_kyriazi,rest,342,113,A2,1
+u090,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0133,has_one_score,penny_kyriazi,low,342,113,A7,0
+u091,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0134,has_one_score,penny_kyriazi,rest,342,113,A5,1
+u092,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0165,has_one_score,penny_kyriazi,rest,342,113,A3,1
+u093,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0168,has_one_score,penny_kyriazi,low,342,113,A8,0
+u094,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0169,has_one_score,penny_kyriazi,rest,342,113,A7,1
+u095,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0235,has_one_score,penny_kyriazi,rest,342,113,A6,1
+u096,fracas__grok-4-20__zero-shot__en,fracas,grok-4-20,fracas-0339,has_one_score,penny_kyriazi,rest,342,113,A5,1
+u097,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0006,has_one_score,penny_kyriazi,rest,342,136,A6,1
+u098,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0164,has_one_score,penny_kyriazi,low,342,136,A5,1
+u099,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0171,has_one_score,penny_kyriazi,rest,342,136,A3,1
+u100,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0264,has_one_score,penny_kyriazi,rest,342,136,A4,1
+u101,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0265,has_one_score,penny_kyriazi,rest,342,136,A2,1
+u102,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0266,has_one_score,penny_kyriazi,rest,342,136,A3,1
+u103,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0267,has_one_score,penny_kyriazi,rest,342,136,A4,1
+u104,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0268,has_one_score,penny_kyriazi,rest,342,136,A8,1
+u105,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0269,has_one_score,penny_kyriazi,rest,342,136,A8,0
+u106,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0312,has_one_score,penny_kyriazi,rest,342,136,A7,1
+u107,fracas__llama-3.3-70b__zero-shot__en,fracas,llama-3.3-70b,fracas-0340,has_one_score,penny_kyriazi,low,342,136,A2,0
+u108,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0074,has_one_score,dionisis_p,low,342,128,A7,0
+u109,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0179,has_one_score,dionisis_p,rest,342,128,A8,1
+u110,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0030,has_one_score,penny_kyriazi,low,342,128,A7,0
+u111,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0033,has_one_score,penny_kyriazi,rest,342,128,A6,1
+u112,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0097,has_one_score,penny_kyriazi,rest,342,128,A8,1
+u113,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0101,has_one_score,penny_kyriazi,low,342,128,A4,1
+u114,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0149,has_one_score,penny_kyriazi,rest,342,128,A5,1
+u115,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0196,has_one_score,penny_kyriazi,low,342,128,A7,0
+u116,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0199,has_one_score,penny_kyriazi,rest,342,128,A8,1
+u117,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0200,has_one_score,penny_kyriazi,low,342,128,A6,0
+u118,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0245,has_one_score,penny_kyriazi,rest,342,128,A2,1
+u119,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0273,has_one_score,penny_kyriazi,low,342,128,A2,0
+u120,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0277,has_one_score,penny_kyriazi,rest,342,128,A5,1
+u121,fracas__llama-4-maverick__zero-shot__en,fracas,llama-4-maverick,fracas-0328,has_one_score,penny_kyriazi,rest,342,128,A3,1
+u122,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0001,has_one_score,penny_kyriazi,rest,342,137,A3,1
+u123,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0013,has_one_score,penny_kyriazi,rest,342,137,A8,1
+u124,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0090,has_one_score,penny_kyriazi,low,342,137,A6,0
+u125,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0095,has_one_score,penny_kyriazi,low,342,137,A4,0
+u126,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0105,has_one_score,penny_kyriazi,rest,342,137,A5,1
+u127,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0115,has_one_score,penny_kyriazi,rest,342,137,A7,1
+u128,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0202,has_one_score,penny_kyriazi,rest,342,137,A7,1
+u129,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0225,has_one_score,penny_kyriazi,low,342,137,A3,0
+u130,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0232,has_one_score,penny_kyriazi,rest,342,137,A4,1
+u131,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0300,has_one_score,penny_kyriazi,rest,342,137,A6,1
+u132,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0337,has_one_score,penny_kyriazi,low,342,137,A5,0
+u133,fracas__mistral-large-3__zero-shot__en,fracas,mistral-large-3,fracas-0340,has_one_score,penny_kyriazi,low,342,137,A2,0
+u134,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0172,has_one_score,dionisis_p,low,1043,244,A1,1
+u135,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0185,has_one_score,dionisis_p,rest,1043,244,A3,1
+u136,oyxoy__deepseek-v4-pro__zero-shot__en,oyxoy,deepseek-v4-pro,oyxoy-0398,has_one_score,dionisis_p,rest,1048,292,A4,1
+u137,oyxoy__deepseek-v4-pro__zero-shot__en,oyxoy,deepseek-v4-pro,oyxoy-1010,has_one_score,dionisis_p,rest,1048,292,A5,0
+u138,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0325,has_one_score,dionisis_p,low,1048,259,A8,0
+u139,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0545,has_one_score,dionisis_p,low,1048,259,A6,1
+u140,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0690,has_one_score,dionisis_p,low,1048,259,A1,0
+u141,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0802,has_one_score,dionisis_p,low,1048,259,A7,0
+u142,oyxoy__gpt-5.4__zero-shot__en,oyxoy,gpt-5.4,oyxoy-0957,has_one_score,dionisis_p,rest,1047,188,A3,1
+u143,oyxoy__grok-4-20-reasoning__zero-shot__en,oyxoy,grok-4-20-reasoning,oyxoy-0378,has_one_score,dionisis_p,rest,1048,181,A5,1
+u144,oyxoy__grok-4-20-reasoning__zero-shot__en,oyxoy,grok-4-20-reasoning,oyxoy-0963,has_one_score,dionisis_p,rest,1048,181,A4,1
+u145,oyxoy__grok-4-20__zero-shot__en,oyxoy,grok-4-20,oyxoy-0601,has_one_score,dionisis_p,low,1048,341,A6,1
+u146,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-0619,has_one_score,dionisis_p,low,1048,475,A7,0
+u147,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-0861,has_one_score,dionisis_p,rest,1048,475,A8,1
+u148,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-1004,has_one_score,dionisis_p,low,1048,475,A1,1
+u149,oyxoy__llama-4-maverick__zero-shot__en,oyxoy,llama-4-maverick,oyxoy-0058,has_one_score,dionisis_p,rest,1045,357,A3,1
+u150,oyxoy__llama-4-maverick__zero-shot__en,oyxoy,llama-4-maverick,oyxoy-0132,has_one_score,dionisis_p,rest,1045,357,A4,1
+u151,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-0376,has_one_score,dionisis_p,low,1049,381,A5,0
+u152,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-0523,has_one_score,dionisis_p,low,1049,381,A7,0
+u153,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-1029,has_one_score,dionisis_p,low,1049,381,A6,0
+u154,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0303,new,,low,342,77,A2 A3,0
+u155,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0078,new,,low,342,77,A3 A4,0
+u156,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0329,new,,low,342,77,A4 A5,0
+u157,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0288,new,,rest,342,77,A1 A8,1
+u158,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0021,new,,rest,342,77,A2 A3,1
+u159,fracas-translated__gpt-5.4__zero-shot__en,fracas-translated,gpt-5.4,fracas-0020,new,,rest,342,77,A4 A5,1
+u160,fracas-translated__llama-4-maverick__zero-shot__en,fracas-translated,llama-4-maverick,fracas-0053,new,,low,341,140,A6 A7,0
+u161,fracas-translated__llama-4-maverick__zero-shot__en,fracas-translated,llama-4-maverick,fracas-0149,new,,low,341,140,A7 A8,0
+u162,fracas-translated__llama-4-maverick__zero-shot__en,fracas-translated,llama-4-maverick,fracas-0159,new,,low,341,140,A4 A5,0
+u163,fracas-translated__llama-4-maverick__zero-shot__en,fracas-translated,llama-4-maverick,fracas-0230,new,,rest,341,140,A2 A3,1
+u164,fracas-translated__llama-4-maverick__zero-shot__en,fracas-translated,llama-4-maverick,fracas-0270,new,,rest,341,140,A1 A8,1
+u165,fracas-translated__grok-4-20__zero-shot__en,fracas-translated,grok-4-20,fracas-0013,new,,low,342,137,A3 A4,1
+u166,fracas-translated__grok-4-20__zero-shot__en,fracas-translated,grok-4-20,fracas-0126,new,,low,342,137,A1 A8,1
+u167,fracas-translated__grok-4-20__zero-shot__en,fracas-translated,grok-4-20,fracas-0271,new,,low,342,137,A2 A3,0
+u168,fracas-translated__grok-4-20__zero-shot__en,fracas-translated,grok-4-20,fracas-0108,new,,rest,342,137,A3 A4,1
+u169,fracas-translated__grok-4-20__zero-shot__en,fracas-translated,grok-4-20,fracas-0214,new,,rest,342,137,A5 A6,1
+u170,fracas-translated__gpt-4o__zero-shot__en,fracas-translated,gpt-4o,fracas-0237,new,,low,342,119,A1 A2,1
+u171,fracas-translated__gpt-4o__zero-shot__en,fracas-translated,gpt-4o,fracas-0119,new,,low,342,119,A2 A3,1
+u172,fracas-translated__gpt-4o__zero-shot__en,fracas-translated,gpt-4o,fracas-0308,new,,low,342,119,A1 A8,0
+u173,fracas-translated__gpt-4o__zero-shot__en,fracas-translated,gpt-4o,fracas-0002,new,,rest,342,119,A4 A5,1
+u174,fracas-translated__gpt-4o__zero-shot__en,fracas-translated,gpt-4o,fracas-0325,new,,rest,342,119,A1 A2,1
+u175,fracas-translated__deepseek-v4-pro__zero-shot__en,fracas-translated,deepseek-v4-pro,fracas-0323,new,,low,342,116,A5 A6,0
+u176,fracas-translated__deepseek-v4-pro__zero-shot__en,fracas-translated,deepseek-v4-pro,fracas-0076,new,,low,342,116,A1 A8,0
+u177,fracas-translated__deepseek-v4-pro__zero-shot__en,fracas-translated,deepseek-v4-pro,fracas-0283,new,,low,342,116,A7 A8,0
+u178,fracas-translated__deepseek-v4-pro__zero-shot__en,fracas-translated,deepseek-v4-pro,fracas-0168,new,,rest,342,116,A1 A2,1
+u179,fracas-translated__deepseek-v4-pro__zero-shot__en,fracas-translated,deepseek-v4-pro,fracas-0137,new,,rest,342,116,A1 A8,1
+u180,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0181,new,,low,342,157,A5 A6,0
+u181,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0080,new,,low,342,157,A2 A3,0
+u182,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0128,new,,low,342,157,A6 A7,1
+u183,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0172,new,,rest,342,157,A7 A8,1
+u184,fracas-translated__llama-3.3-70b__zero-shot__en,fracas-translated,llama-3.3-70b,fracas-0067,new,,rest,342,157,A7 A8,1
+u185,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0052,new,,low,342,159,A1 A2,0
+u186,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0221,new,,low,342,159,A6 A7,0
+u187,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0054,new,,low,342,159,A5 A6,0
+u188,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0197,new,,rest,342,159,A6 A7,1
+u189,fracas-translated__mistral-large-3__zero-shot__en,fracas-translated,mistral-large-3,fracas-0180,new,,rest,342,159,A5 A6,1
+u190,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0341,new,,low,342,93,A3 A4,0
+u191,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0138,new,,low,342,93,A4 A5,0
+u192,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0022,new,,low,342,93,A5 A6,0
+u193,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0295,new,,rest,342,93,A4 A5,1
+u194,fracas-translated__grok-4-20-reasoning__zero-shot__en,fracas-translated,grok-4-20-reasoning,fracas-0189,new,,rest,342,93,A7 A8,1
+u195,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0191,new,,low,342,147,A1 A2,0
+u196,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0042,new,,low,342,147,A3 A4,0
+u197,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0337,new,,low,342,147,A1 A2,0
+u198,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0198,new,,rest,342,147,A3 A4,1
+u199,fracas-translated__deepseek-r1__zero-shot__en,fracas-translated,deepseek-r1,fracas-0046,new,,rest,342,147,A6 A7,1
+u200,fracas-extended__gpt-4o__zero-shot__en,fracas-extended,gpt-4o,fracas-0398,new,,low,427,170,A1 A2,1
+u201,fracas-extended__gpt-4o__zero-shot__en,fracas-extended,gpt-4o,fracas-0387,new,,low,427,170,A4 A5,0
+u202,fracas-extended__gpt-4o__zero-shot__en,fracas-extended,gpt-4o,fracas-0485,new,,low,427,170,A3 A4,0
+u203,fracas-extended__gpt-4o__zero-shot__en,fracas-extended,gpt-4o,fracas-0673,new,,rest,427,170,A1 A8,1
+u204,fracas-extended__gpt-4o__zero-shot__en,fracas-extended,gpt-4o,fracas-0483,new,,rest,427,170,A6 A7,1
+u205,fracas-extended__llama-4-maverick__zero-shot__en,fracas-extended,llama-4-maverick,fracas-0395,new,,low,423,207,A5 A6,0
+u206,fracas-extended__llama-4-maverick__zero-shot__en,fracas-extended,llama-4-maverick,fracas-0469,new,,low,423,207,A5 A6,0
+u207,fracas-extended__llama-4-maverick__zero-shot__en,fracas-extended,llama-4-maverick,fracas-0408,new,,low,423,207,A2 A3,0
+u208,fracas-extended__llama-4-maverick__zero-shot__en,fracas-extended,llama-4-maverick,fracas-0569,new,,rest,423,207,A7 A8,1
+u209,fracas-extended__llama-4-maverick__zero-shot__en,fracas-extended,llama-4-maverick,fracas-0513,new,,rest,423,207,A6 A7,1
+u210,fracas-extended__grok-4-20-reasoning__zero-shot__en,fracas-extended,grok-4-20-reasoning,fracas-0716,new,,low,427,150,A7 A8,0
+u211,fracas-extended__grok-4-20-reasoning__zero-shot__en,fracas-extended,grok-4-20-reasoning,fracas-0648,new,,low,427,150,A2 A3,0
+u212,fracas-extended__grok-4-20-reasoning__zero-shot__en,fracas-extended,grok-4-20-reasoning,fracas-0488,new,,low,427,150,A1 A2,0
+u213,fracas-extended__grok-4-20-reasoning__zero-shot__en,fracas-extended,grok-4-20-reasoning,fracas-0647,new,,rest,427,150,A3 A4,1
+u214,fracas-extended__grok-4-20-reasoning__zero-shot__en,fracas-extended,grok-4-20-reasoning,fracas-0634,new,,rest,427,150,A7 A8,1
+u215,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0489,new,,low,427,158,A6 A7,0
+u216,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0517,new,,low,427,158,A1 A8,0
+u217,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0404,new,,low,427,158,A6 A7,0
+u218,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0618,new,,rest,427,158,A1 A8,1
+u219,fracas-extended__deepseek-v4-pro__zero-shot__en,fracas-extended,deepseek-v4-pro,fracas-0628,new,,rest,427,158,A4 A5,1
+u220,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0440,new,,low,427,219,A1 A2,1
+u221,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0630,new,,low,427,219,A1 A8,0
+u222,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0740,new,,low,427,219,A2 A3,1
+u223,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0527,new,,rest,427,219,A7 A8,1
+u224,fracas-extended__llama-3.3-70b__zero-shot__en,fracas-extended,llama-3.3-70b,fracas-0449,new,,rest,427,219,A1 A2,1
+u225,fracas-extended__grok-4-20__zero-shot__en,fracas-extended,grok-4-20,fracas-0639,new,,low,427,188,A7 A8,0
+u226,fracas-extended__grok-4-20__zero-shot__en,fracas-extended,grok-4-20,fracas-0559,new,,low,427,188,A3 A4,0
+u227,fracas-extended__grok-4-20__zero-shot__en,fracas-extended,grok-4-20,fracas-0494,new,,rest,427,188,A5 A6,1
+u228,fracas-extended__grok-4-20__zero-shot__en,fracas-extended,grok-4-20,fracas-0664,new,,rest,427,188,A1 A8,1
+u229,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0751,new,,low,426,214,A6 A7,0
+u230,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0689,new,,low,426,214,A5 A6,0
+u231,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0474,new,,rest,426,214,A4 A5,1
+u232,fracas-extended__deepseek-r1__zero-shot__en,fracas-extended,deepseek-r1,fracas-0726,new,,rest,426,214,A1 A8,1
+u233,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0498,new,,low,427,127,A4 A5,0
+u234,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0759,new,,low,427,127,A2 A3,0
+u235,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0382,new,,rest,427,127,A4 A5,1
+u236,fracas-extended__gpt-5.4__zero-shot__en,fracas-extended,gpt-5.4,fracas-0540,new,,rest,427,127,A5 A6,1
+u237,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0380,new,,low,427,218,A3 A4,0
+u238,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0510,new,,low,427,218,A3 A4,0
+u239,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0593,new,,rest,427,218,A2 A3,1
+u240,fracas-extended__mistral-large-3__zero-shot__en,fracas-extended,mistral-large-3,fracas-0530,new,,rest,427,218,A1 A2,1
+u241,fracas-multilabel__gpt-4o__zero-shot__en,fracas-multilabel,gpt-4o,fracas-multilabel-0334,new,,low,713,220,A7 A8,0
+u242,fracas-multilabel__gpt-4o__zero-shot__en,fracas-multilabel,gpt-4o,fracas-multilabel-0557,new,,low,713,220,A2 A3,0
+u243,fracas-multilabel__gpt-4o__zero-shot__en,fracas-multilabel,gpt-4o,fracas-multilabel-0372,new,,low,713,220,A2 A3,0
+u244,fracas-multilabel__gpt-4o__zero-shot__en,fracas-multilabel,gpt-4o,fracas-multilabel-0118,new,,rest,713,220,A4 A5,1
+u245,fracas-multilabel__gpt-4o__zero-shot__en,fracas-multilabel,gpt-4o,fracas-multilabel-0203,new,,rest,713,220,A6 A7,1
+u246,fracas-multilabel__grok-4-20-reasoning__zero-shot__en,fracas-multilabel,grok-4-20-reasoning,fracas-multilabel-0113,new,,low,713,169,A2 A3,0
+u247,fracas-multilabel__grok-4-20-reasoning__zero-shot__en,fracas-multilabel,grok-4-20-reasoning,fracas-multilabel-0291,new,,low,713,169,A3 A4,0
+u248,fracas-multilabel__grok-4-20-reasoning__zero-shot__en,fracas-multilabel,grok-4-20-reasoning,fracas-multilabel-0624,new,,low,713,169,A1 A8,0
+u249,fracas-multilabel__grok-4-20-reasoning__zero-shot__en,fracas-multilabel,grok-4-20-reasoning,fracas-multilabel-0371,new,,rest,713,169,A2 A3,1
+u250,fracas-multilabel__grok-4-20-reasoning__zero-shot__en,fracas-multilabel,grok-4-20-reasoning,fracas-multilabel-0588,new,,rest,713,169,A4 A5,1
+u251,fracas-multilabel__deepseek-v4-pro__zero-shot__en,fracas-multilabel,deepseek-v4-pro,fracas-multilabel-0585,new,,low,713,199,A3 A4,0
+u252,fracas-multilabel__deepseek-v4-pro__zero-shot__en,fracas-multilabel,deepseek-v4-pro,fracas-multilabel-0386,new,,low,713,199,A6 A7,1
+u253,fracas-multilabel__deepseek-v4-pro__zero-shot__en,fracas-multilabel,deepseek-v4-pro,fracas-multilabel-0352,new,,low,713,199,A1 A2,0
+u254,fracas-multilabel__deepseek-v4-pro__zero-shot__en,fracas-multilabel,deepseek-v4-pro,fracas-multilabel-0169,new,,rest,713,199,A6 A7,1
+u255,fracas-multilabel__deepseek-v4-pro__zero-shot__en,fracas-multilabel,deepseek-v4-pro,fracas-multilabel-0098,new,,rest,713,199,A6 A7,1
+u256,fracas-multilabel__deepseek-r1__zero-shot__en,fracas-multilabel,deepseek-r1,fracas-multilabel-0532,new,,low,712,194,A4 A5,0
+u257,fracas-multilabel__deepseek-r1__zero-shot__en,fracas-multilabel,deepseek-r1,fracas-multilabel-0514,new,,low,712,194,A7 A8,0
+u258,fracas-multilabel__deepseek-r1__zero-shot__en,fracas-multilabel,deepseek-r1,fracas-multilabel-0076,new,,rest,712,194,A4 A5,1
+u259,fracas-multilabel__deepseek-r1__zero-shot__en,fracas-multilabel,deepseek-r1,fracas-multilabel-0541,new,,rest,712,194,A5 A6,1
+u260,fracas-multilabel__llama-4-maverick__zero-shot__en,fracas-multilabel,llama-4-maverick,fracas-multilabel-0053,new,,low,711,278,A5 A6,0
+u261,fracas-multilabel__llama-4-maverick__zero-shot__en,fracas-multilabel,llama-4-maverick,fracas-multilabel-0130,new,,low,711,278,A7 A8,0
+u262,fracas-multilabel__llama-4-maverick__zero-shot__en,fracas-multilabel,llama-4-maverick,fracas-multilabel-0157,new,,rest,711,278,A3 A4,1
+u263,fracas-multilabel__llama-4-maverick__zero-shot__en,fracas-multilabel,llama-4-maverick,fracas-multilabel-0535,new,,rest,711,278,A5 A6,0
+u264,fracas-multilabel__llama-3.3-70b__zero-shot__en,fracas-multilabel,llama-3.3-70b,fracas-multilabel-0143,new,,low,713,328,A5 A6,0
+u265,fracas-multilabel__llama-3.3-70b__zero-shot__en,fracas-multilabel,llama-3.3-70b,fracas-multilabel-0485,new,,low,713,328,A1 A2,1
+u266,fracas-multilabel__llama-3.3-70b__zero-shot__en,fracas-multilabel,llama-3.3-70b,fracas-multilabel-0602,new,,rest,713,328,A2 A3,0
+u267,fracas-multilabel__llama-3.3-70b__zero-shot__en,fracas-multilabel,llama-3.3-70b,fracas-multilabel-0094,new,,rest,713,328,A1 A8,1
+u268,fracas-multilabel__gpt-5.4__zero-shot__en,fracas-multilabel,gpt-5.4,fracas-multilabel-0470,new,,low,713,163,A7 A8,0
+u269,fracas-multilabel__gpt-5.4__zero-shot__en,fracas-multilabel,gpt-5.4,fracas-multilabel-0469,new,,low,713,163,A1 A2,0
+u270,fracas-multilabel__gpt-5.4__zero-shot__en,fracas-multilabel,gpt-5.4,fracas-multilabel-0652,new,,rest,713,163,A7 A8,1
+u271,fracas-multilabel__gpt-5.4__zero-shot__en,fracas-multilabel,gpt-5.4,fracas-multilabel-0358,new,,rest,713,163,A3 A4,1
+u272,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0009,new,,low,713,286,A4 A5,0
+u273,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0127,new,,low,713,286,A1 A2,1
+u274,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0612,new,,rest,713,286,A1 A2,1
+u275,fracas-multilabel__mistral-large-3__zero-shot__en,fracas-multilabel,mistral-large-3,fracas-multilabel-0471,new,,rest,713,286,A6 A7,1
+u276,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0614,new,,low,713,252,A1 A8,0
+u277,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0210,new,,low,713,252,A5 A6,1
+u278,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0638,new,,rest,713,252,A1 A8,1
+u279,fracas-multilabel__grok-4-20__zero-shot__en,fracas-multilabel,grok-4-20,fracas-multilabel-0522,new,,rest,713,252,A3 A4,1
+u280,oyxoy__grok-4-20__zero-shot__en,oyxoy,grok-4-20,oyxoy-0829,new,,low,1048,341,A2 A3,1
+u281,oyxoy__grok-4-20__zero-shot__en,oyxoy,grok-4-20,oyxoy-0284,new,,low,1048,341,A4 A5,0
+u282,oyxoy__grok-4-20__zero-shot__en,oyxoy,grok-4-20,oyxoy-0780,new,,rest,1048,341,A7 A8,1
+u283,oyxoy__grok-4-20__zero-shot__en,oyxoy,grok-4-20,oyxoy-0153,new,,rest,1048,341,A7 A8,1
+u284,oyxoy__gpt-5.4__zero-shot__en,oyxoy,gpt-5.4,oyxoy-0948,new,,low,1047,188,A2 A3,0
+u285,oyxoy__gpt-5.4__zero-shot__en,oyxoy,gpt-5.4,oyxoy-0409,new,,low,1047,188,A6 A7,0
+u286,oyxoy__gpt-5.4__zero-shot__en,oyxoy,gpt-5.4,oyxoy-0817,new,,rest,1047,188,A6 A7,1
+u287,oyxoy__gpt-5.4__zero-shot__en,oyxoy,gpt-5.4,oyxoy-0641,new,,rest,1047,188,A3 A4,1
+u288,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0727,new,,low,1043,244,A5 A6,0
+u289,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0221,new,,low,1043,244,A3 A4,1
+u290,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0208,new,,rest,1043,244,A1 A2,1
+u291,oyxoy__deepseek-r1__zero-shot__en,oyxoy,deepseek-r1,oyxoy-0498,new,,rest,1043,244,A1 A2,1
+u292,oyxoy__llama-4-maverick__zero-shot__en,oyxoy,llama-4-maverick,oyxoy-0231,new,,low,1045,357,A4 A5,0
+u293,oyxoy__llama-4-maverick__zero-shot__en,oyxoy,llama-4-maverick,oyxoy-0851,new,,low,1045,357,A5 A6,0
+u294,oyxoy__llama-4-maverick__zero-shot__en,oyxoy,llama-4-maverick,oyxoy-0847,new,,rest,1045,357,A2 A3,1
+u295,oyxoy__deepseek-v4-pro__zero-shot__en,oyxoy,deepseek-v4-pro,oyxoy-0004,new,,low,1048,292,A1 A8,0
+u296,oyxoy__deepseek-v4-pro__zero-shot__en,oyxoy,deepseek-v4-pro,oyxoy-0644,new,,low,1048,292,A7 A8,0
+u297,oyxoy__deepseek-v4-pro__zero-shot__en,oyxoy,deepseek-v4-pro,oyxoy-0713,new,,rest,1048,292,A1 A8,1
+u298,oyxoy__grok-4-20-reasoning__zero-shot__en,oyxoy,grok-4-20-reasoning,oyxoy-0027,new,,low,1048,181,A2 A3,0
+u299,oyxoy__grok-4-20-reasoning__zero-shot__en,oyxoy,grok-4-20-reasoning,oyxoy-0161,new,,low,1048,181,A1 A8,0
+u300,oyxoy__grok-4-20-reasoning__zero-shot__en,oyxoy,grok-4-20-reasoning,oyxoy-0470,new,,rest,1048,181,A3 A4,1
+u301,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-1033,new,,low,1048,475,A1 A2,0
+u302,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-0991,new,,low,1048,475,A5 A6,0
+u303,oyxoy__llama-3.3-70b__zero-shot__en,oyxoy,llama-3.3-70b,oyxoy-0604,new,,rest,1048,475,A6 A7,1
+u304,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-0340,new,,low,1049,381,A1 A8,0
+u305,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-0098,new,,low,1049,381,A1 A2,0
+u306,oyxoy__mistral-large-3__zero-shot__en,oyxoy,mistral-large-3,oyxoy-0407,new,,rest,1049,381,A6 A7,1
+u307,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-1001,new,,low,1048,259,A4 A5,0
+u308,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0675,new,,low,1048,259,A3 A4,0
+u309,oyxoy__gpt-4o__zero-shot__en,oyxoy,gpt-4o,oyxoy-0106,new,,rest,1048,259,A7 A8,1
