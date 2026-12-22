@@ -90,7 +90,7 @@
         </div>
       </div>
       <div class="progress" aria-hidden="true"><div id="progFill"></div></div>
-      <p class="muted" id="progText" style="margin:6px 0 0"></p>
+      <p class="muted" style="margin:6px 0 0"><span id="progText"></span> <span id="savedNote" aria-live="polite"></span></p>
     </div>
 
     <div id="doneBox" class="done-box" hidden>
@@ -168,7 +168,13 @@
     return t.replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
   }
   function load(code) { var raw = sget(KEY + code); if (!raw) return null; try { return JSON.parse(raw); } catch (e) { return null; } }
-  function save() { sset(KEY + state.code, JSON.stringify(state)); sset(LAST, state.code); }
+  function two(n) { return (n < 10 ? "0" : "") + n; }
+  function noteSaved() {
+    var el = $("savedNote"), d = new Date();
+    if (storageOK) { el.textContent = "· Saved on this computer at " + two(d.getHours()) + ":" + two(d.getMinutes()); el.style.color = "var(--ok)"; }
+    else { el.textContent = "· Not saved. Download your results before you close this tab."; el.style.color = "var(--warn)"; }
+  }
+  function save() { sset(KEY + state.code, JSON.stringify(state)); sset(LAST, state.code); noteSaved(); }
   function isDone(uid) { var s = state.scores[uid]; if (!s) return false; return CRITERIA.every(function (c) { return typeof s[c.key] === "number"; }); }
   function isPart(uid) { var s = state.scores[uid]; if (!s) return false; return !isDone(uid) && (CRITERIA.some(function (c) { return typeof s[c.key] === "number"; }) || !!s.notes); }
   function nDone() { return list.filter(isDone).length; }
